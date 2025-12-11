@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap');
+
+:root {
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: radial-gradient(circle at 20% 20%, #fff3e3 0, transparent 35%),
+    radial-gradient(circle at 80% 0%, #f0e0d1 0, transparent 30%),
+    #fbf6ef;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Figtree', 'Inter', system-ui, -apple-system, sans-serif;
+  color: #1f120a;
+}
+
+#root {
+  min-height: 100vh;
+}
